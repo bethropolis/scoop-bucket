@@ -1,12 +1,12 @@
 {
-    "version": "0.6.9",
+    "version": "0.6.10",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bethropolis/localgo/releases/download/v0.6.9/localgo_0.6.9_windows_amd64.zip",
+            "url": "https://github.com/bethropolis/localgo/releases/download/v0.6.10/localgo_0.6.10_windows_amd64.zip",
             "bin": [
                 "localgo.exe"
             ],
-            "hash": "54231b6cd5b102d699cf7c5c431bca6036ab092162ef6b0754cf0326a1798470"
+            "hash": "3d6fba8a89bc37ea089e1f332334231675edd7a2c121405ade249497f49f14b1"
         }
     },
     "homepage": "https://github.com/bethropolis/localgo",
