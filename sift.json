@@ -1,19 +1,19 @@
 {
-    "version": "1.10.0",
+    "version": "1.12.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bethropolis/sift/releases/download/v1.10.0/sift_1.10.0_windows_amd64.zip",
+            "url": "https://github.com/bethropolis/sift/releases/download/v1.12.0/sift_1.12.0_windows_amd64.zip",
             "bin": [
                 "sift.exe"
             ],
-            "hash": "9395b8c7e771c501034ebcb240ac748e9e019335a4b935745b38a2e17e190997"
+            "hash": "e9f2bca3a3eb9ab02301b2eedcd74f104e148b0e1601aa85f74116ce0513fca1"
         },
         "arm64": {
-            "url": "https://github.com/bethropolis/sift/releases/download/v1.10.0/sift_1.10.0_windows_arm64.zip",
+            "url": "https://github.com/bethropolis/sift/releases/download/v1.12.0/sift_1.12.0_windows_arm64.zip",
             "bin": [
                 "sift.exe"
             ],
-            "hash": "625565f25e66513e1b94a20d5bed318bf67d47d6027aec93efb92e9d937735d0"
+            "hash": "70f16e0520b647c015be233dfd5c61afa576b6595873bcf05de617665f912199"
         }
     },
     "homepage": "https://github.com/bethropolis/sift",
